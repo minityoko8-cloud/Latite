@@ -56,6 +56,7 @@
 #include "modules/hud/FrameTimeDisplay.h"
 #include "modules/hud/WAILA.h"
 #include "modules/hud/DirectionHud.h"
+#include "modules/hud/PlayTimer.h"
 
 #include "client/event/events/KeyUpdateEvent.h"
 
@@ -111,6 +112,7 @@ ModuleManager::ModuleManager() {
     this->items.push_back(std::make_shared<AutoGG>());
     this->items.push_back(std::make_shared<HiveTranslate>());
     this->items.push_back(std::make_shared<FrameTimeDisplay>());
+    this->items.push_back(std::make_shared<PlayTimer>());
     this->items.push_back(std::make_shared<BlockGame>());
     this->items.push_back(std::make_shared<SkinStealer>());
     this->items.push_back(std::make_shared<KillNotification>());
